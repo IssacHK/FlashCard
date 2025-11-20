@@ -1,0 +1,5 @@
+{
+  "name": "FlashGenius",
+  "description": "A smart flashcard application powered by Gemini AI, allowing users to create, study, and quiz themselves on various topics with AI-generated content.",
+  "requestFramePermissions": []
+}
